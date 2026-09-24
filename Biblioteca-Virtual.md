@@ -41,6 +41,8 @@ Fluxo de Exceção – CE1: Falha no envio do arquivo
 3. Sistema: Solicita que o bibliotecário tente enviar o arquivo novamente.
 4. O caso de uso é encerrado caso o problema continue.
 
+
+
 Especificação de Caso de Uso:
 
 Código / Nome do Caso de Uso: UC002 – Adicionar comentário
@@ -68,6 +70,9 @@ Sistema: Exibe uma mensagem informando que o comentário foi adicionado com suce
 Fluxo Alternativo: Caso o usuário desista de adicionar o comentário antes de enviá-lo, ele seleciona a opção de cancelar. O sistema descarta o comentário digitado e retorna para a página da obra.
 
 Fluxo de Exceção: Caso o usuário tente enviar o comentário sem preencher o campo, o sistema informa que é necessário escrever um comentário antes de continuar.
+
+
+
 
 Especificação de Caso de Uso
 
@@ -107,6 +112,9 @@ Fluxo de Exceção – CE1: Falha ao salvar o livro
 2. Sistema: Informa ao usuário que não foi possível salvar o livro.
 3. Sistema: Solicita que o usuário tente realizar a operação novamente.
 4. O caso de uso é encerrado caso o problema continue.
+
+
+
 
 Código / Nome do Caso de Uso: UC004 – Consultar obras
 
@@ -148,11 +156,14 @@ Sistema: Informa ao usuário que não foi possível concluir a consulta.
 Sistema: Solicita que o usuário tente realizar a operação novamente.
 O caso de uso é encerrado caso o problema continue.
 
+
+
+
  Especificação de Caso de Uso:
 
-Código / Nome do Caso de Uso: UC007 - Remover obra
+Código / Nome do Caso de Uso: UC005 - Remover obra
 
-Ator Principal: Bibliotecário JPG
+Ator Principal: Bibliotecário 
 
 Resumo: O bibliotecário remove uma obra do acervo da Biblioteca Digital quando ela não deve mais estar disponível para consulta ou leitura.
 
