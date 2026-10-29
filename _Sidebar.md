@@ -11,7 +11,7 @@
 
 ### Diagramas de sequência
 - [[UC001 - DigitalizarObra.md]]
-- [[UC003 - SalvarLivro.md]]
+- [[UC003 - Salvar Livro.md]]
 - [[UC004 - AdicionarComentario.md]]
 - [[UC007 - Remover Obra.md]]
 - [[UC Consultar Obras.md]]
