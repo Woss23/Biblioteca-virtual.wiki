@@ -10,9 +10,9 @@
 - [[Salvar Livro.md]]
 
 ### Diagramas de sequência
-- [[UC001 - DigitalizarObra]]
-- [[UC003 - SalvarLivro]]
-- [[UC004 - AdicionarComentario]]
-- [[UC007 - Remover Obra]]
-- [[UC Consultar Obras]]
+- [[UC001 - DigitalizarObra.md]]
+- [[UC003 - SalvarLivro.md]]
+- [[UC004 - AdicionarComentario.md]]
+- [[UC007 - Remover Obra.md]]
+- [[UC Consultar Obras.md]]
 
