@@ -10,9 +10,9 @@
 - [[Salvar Livro.md]]
 
 ### Diagramas de sequência
-- [[https://github.com/Woss23/Biblioteca-virtual/wiki/UC001---DigitalizarObra.md]]
-- [[UC003---Salvar-Livro.md]]
-- [[UC004 - Adicionar Comentario.md]]
-- [[UC007 - Remover Obra.md]]
-- [[UC Consultar Obras.md]]
+- [UC001 - Digitalizar obra](https://github.com/Woss23/Biblioteca-virtual/wiki/UC001---DigitalizarObra.md)
+- [UC003 - Salvar livro](https://github.com/Woss23/Biblioteca-virtual/wiki/UC003---Salvar-Livro.md)
+- [UC004 - Adicionar comentário](https://github.com/Woss23/Biblioteca-virtual/wiki/UC004---Adicionar-Comentario.md)
+- [UC007 - Remover obra](https://github.com/Woss23/Biblioteca-virtual/wiki/UC007---Remover-Obra.md)
+- [UC - Consultar obras](https://github.com/Woss23/Biblioteca-virtual/wiki/UC-Consultar-Obras.md)
 
