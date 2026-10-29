@@ -3,11 +3,11 @@
 
 ### Casos de uso
 - [[Diagrama de Caso de Uso.md]]
-- [[Adicionar comentário]]
-- [[Consultar Obras]]
-- [[Digitalizar obra]]
-- [[Remover Obra]]
-- [[Salvar Livro]]
+- [[Adicionar comentário.md]]
+- [[Consultar Obras.md]]
+- [[Digitalizar obra.md]]
+- [[Remover Obra.md]]
+- [[Salvar Livro.md]]
 
 ### Diagramas de sequência
 - [[UC001 - DigitalizarObra]]
