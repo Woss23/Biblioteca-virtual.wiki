@@ -2,6 +2,7 @@
 - [[Modelo de Negócios]]
 
 ### Casos de uso
+- [[Diagrama de Caso de Uso.md]]
 - [[Adicionar comentário]]
 - [[Consultar Obras]]
 - [[Digitalizar obra]]
@@ -14,4 +15,4 @@
 - [[UC004 - AdicionarComentario]]
 - [[UC007 - Remover Obra]]
 - [[UC Consultar Obras]]
-- [[Diagrama]]
+
