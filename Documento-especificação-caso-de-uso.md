@@ -1,0 +1,1 @@
+[Documento especificação de caso de uso](https://github.com/Woss23/Biblioteca-virtual/blob/a01aad87df730d876d1e6ce905bc1154ddbe4b65/especificacao_requisitos_biblioteca_digital.pdf)
