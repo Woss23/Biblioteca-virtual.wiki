@@ -1,1 +1,0 @@
-[Documento especificação de requisitos](https://github.com/Woss23/Biblioteca-virtual/blob/6979f77b200e228607f32774ff07e786f9b348d4/especificacao_requisitos_biblioteca_digital.pdf)
